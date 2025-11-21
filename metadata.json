@@ -1,0 +1,5 @@
+{
+  "name": "GlobalEcon AI",
+  "description": "An interactive 3D-style global GDP visualization platform powered by Gemini AI. Explore economic data, analyze trends, and get real-time AI insights for every country.",
+  "requestFramePermissions": []
+}
